@@ -208,6 +208,8 @@ cython_debug/
 # Temporary file for partial code execution
 tempCodeRunnerFile.py
 
+.vscode/
+Arthva-User_accessKeys.csv
 # Ruff stuff:
 .ruff_cache/
 
